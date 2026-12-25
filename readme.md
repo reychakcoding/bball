@@ -19,6 +19,4 @@ Outside:
 
 <img width="819" height="711" alt="image" src="https://github.com/user-attachments/assets/8743e295-31e1-4aee-bca8-a5d17a8fb547" />
 
-I don't know how to do tabular format in Github, but here's my 2 row table.
-BOM Item                                      Price
-TPU(https://www.amazon.com/dp/B0H6FSS7D1)     $15.99
+I con't really know how to make a table in Github, but my only item is https://www.amazon.com/dp/B0H6FSS7D1 at a price of 15.99.
