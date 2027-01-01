@@ -1,3 +1,5 @@
+IMPORTANT: my step file is 125mb, and it is under the Releases tab for that reason(max git file is 25mb other than binaries). <img width="1173" height="526" alt="image" src="https://github.com/user-attachments/assets/366e7bad-c054-4a9b-bb4e-04a34243a3a5" />
+
 hi!! This is a model of my airless basketball. I spent like 3 hours on this project, so it isn't 100% perfect.
 I started with a normal sphere. I scaled it up to the size for a regulation ball. 
 I then made and applied seams to the ball, to make it look like a real ball.
@@ -22,8 +24,8 @@ Outside:
 I con't really know how to make a table in Github, but my only item is https://www.amazon.com/dp/B0H6FSS7D1 at a price of 15.99.
 ## Bill of Materials (BOM)
 
-| Item | Quantity | Unit Price | Total Price | Link |
-______________________________________________________
-| TPU Filament (1.75mm, 1kg spool) | 1 | $15.99 | $15.99 | [[Amazon](https://amazon.com)](https://www.amazon.com/dp/B0H6FSS7D1) |
-| **Total** | | | **15.99** | |
+|                Item                 Quantity             Unit Price     Total Price                              Link |
+___________________________________________________________________________________________________________________________________________________________
+| TPU Filament (1.75mm, 1kg spool) |      1      |          $15.99        | $15.99 | [[Amazon](https://amazon.com)](https://www.amazon.com/dp/B0H6FSS7D1) |
+| **Total** |                                                                                               | **15.99** | |
 
