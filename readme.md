@@ -1,4 +1,5 @@
-IMPORTANT: my step file is 125mb, and it is under the Releases tab for that reason(max git file is 25mb other than binaries). <img width="1173" height="526" alt="image" src="https://github.com/user-attachments/assets/366e7bad-c054-4a9b-bb4e-04a34243a3a5" />
+IMPORTANT: my step file is 125mb, and it is under the Releases tab for that reason(max git file is 25mb other than binaries). <img width="1173" height="526" alt="image" src="https://github.com/user-attachments/assets/366e7bad-c054-4a9b-bb4e-04a34243a3a5" />  <img width="286" height="530" alt="image" src="https://github.com/user-attachments/assets/f43ca44e-0429-49af-b23d-8fc4b82f1dd2" />
+
 
 hi!! This is a model of my airless basketball. I spent like 3 hours on this project, so it isn't 100% perfect.
 I started with a normal sphere. I scaled it up to the size for a regulation ball. 
